@@ -2,7 +2,7 @@
 
 [한국어 설명](#한국어)
 
-The plugin for the Euro Truck Simulator 2 mod **Realistic Volvo Dashboard**, a dashboard for the Volvo FH Series 6 (2024). It gives the dashboard what the game does not show by itself: axle weights, the windows on both sides, warnings, the following distance, lane keeping and the settings window.
+The plugin for the Euro Truck Simulator 2 mod **Realistic Volvo Dashboard**, a dashboard for the Volvo FH Series 6 (2024). It gives the dashboard what the game does not show by itself: axle weights, the windows on both sides, warnings, emergency braking, the way to the next waypoint, the following distance, lane keeping and the settings window.
 
 You need both: the mod from the Steam Workshop and this plugin.
 
@@ -32,12 +32,22 @@ All keys can be changed in the settings window.
 | --- | --- |
 | Brake air pressure | The pressure and the safe range |
 | Oil, coolant, turbo | One window each |
-| Destination and rest | Arrival time, time until you need sleep, time until the mandatory break |
+| Destination and rest | Arrival time (at the destination or the next waypoint), time until you need sleep, time until the mandatory break |
 | Weights | Everything together, and the cargo |
 | Damage and wear | Truck, trailer and cargo: damage (wrench), permanent wear (arrow), tyres (wheel) |
 | Delivery | City, cargo, and the time left. Amber: less than an hour to spare. Red: you would be late |
 
 The left window shows consumption and range, or only the average consumption.
+
+The small window at the lower right shows the ETA, the distance and the time. It follows the navigation of the game: a flag is the destination, a pin is the next waypoint.
+
+## Suspension height
+
+The axle page shows in green how far the front, the rear and the trailer stand above (+) or below (-) their usual height, in millimetres. At the usual height nothing is shown.
+
+## Emergency braking
+
+When the emergency braking of the game stops your truck, a red warning appears on every page. The plugin only shows it. Whether the truck brakes is up to the game, so turn it on in the game options if you want it.
 
 ## Settings window
 
@@ -57,7 +67,7 @@ It can be used together with Realistic Scania Smart Dash. Each truck keeps its o
 
 ## Good to know
 
-- Only for cabs with the wheel on the left. The units are km/h, km, tons and bar.
+- For left-hand and right-hand drive cabs. The units follow the game's settings (miles, mpg, °F, psi, pounds, tons). In right-hand drive cabs the dial and the speed are always in mph.
 - It may not work with other Volvo mods or dashboard mods. Just try it.
 - Made for single player. It can also be used in Convoy if the host turns on optional mods, but I have not tested that yet. Feedback is welcome.
 - It works in the memory of the running game and changes no game files. After a game update some parts may stop working.
@@ -84,7 +94,7 @@ The mod and plugin are free. Donations are optional.
 
 # 한국어
 
-유로 트럭 시뮬레이터 2 모드 **Realistic Volvo Dashboard**의 플러그인입니다. 볼보 FH 시리즈 6 (2024) 계기판에 게임이 원래 보여 주지 않는 것을 보여 줍니다: 축별 무게, 양쪽 창, 경고 알림, 차간 거리, 차선 유지, 설정창.
+유로 트럭 시뮬레이터 2 모드 **Realistic Volvo Dashboard**의 플러그인입니다. 볼보 FH 시리즈 6 (2024) 계기판에 게임이 원래 보여 주지 않는 것을 보여 줍니다: 축별 무게, 양쪽 창, 경고 알림, 긴급제동, 다음 경유지까지의 길, 차간 거리, 차선 유지, 설정창.
 
 스팀 창작마당의 모드와 이 플러그인이 둘 다 필요합니다.
 
@@ -114,12 +124,22 @@ The mod and plugin are free. Donations are optional.
 | --- | --- |
 | 브레이크 공기압 | 현재 압력과 안전 범위 |
 | 엔진오일, 냉각수, 터보 | 각각 한 창씩 |
-| 목적지와 휴식 | 도착 시각, 잠을 자야 할 때까지 남은 시간, 의무 휴식까지 남은 시간 |
+| 목적지와 휴식 | 도착 시각(목적지 또는 다음 경유지), 잠을 자야 할 때까지 남은 시간, 의무 휴식까지 남은 시간 |
 | 무게 | 전체 무게와 짐 무게 |
 | 손상과 마모 | 트럭, 트레일러, 짐: 대미지(렌치), 영구 마모(화살표), 타이어(바퀴) |
 | 운송 정보 | 도착지, 화물, 남은 시간. 주황색은 여유가 한 시간 미만, 빨간색은 늦는다는 뜻입니다 |
 
 왼쪽 창은 연비와 주행 가능 거리를 보여 주고, 평균 연비만 띄울 수도 있습니다.
+
+오른쪽 아래 작은 창에는 ETA와 거리, 시간이 나옵니다. 게임 내비를 따라가며, 깃발은 목적지, 핀은 다음 경유지입니다.
+
+## 서스펜션 높이
+
+축하중 화면에 앞축, 뒷축, 트레일러가 기본 높이보다 얼마나 높거나(+) 낮은지(-) 초록색 mm로 나옵니다. 기본 높이일 때는 나오지 않습니다.
+
+## 긴급제동
+
+게임의 긴급제동이 걸리면 어느 화면에서든 빨간 경고가 뜹니다. 플러그인은 표시만 합니다. 제동은 게임이 하는 것이니, 쓰시려면 게임 옵션에서 켜 주세요.
 
 ## 설정창
 
@@ -139,7 +159,7 @@ Realistic Scania Smart Dash와 같이 쓸 수 있습니다. 설정은 트럭마�
 
 ## 알아 두세요
 
-- 왼쪽 운전석에서만 됩니다. 단위는 km/h, km, 톤, bar입니다.
+- 좌핸들과 우핸들 모두 됩니다. 단위가 게임 설정을 따릅니다. (마일, mpg, °F, psi, 파운드, 톤) 우핸들은 원형 눈금과 현재 속도가 항상 mph입니다.
 - 다른 볼보 모드나 계기판 모드와 함께 쓰면 안 될 수 있습니다. 직접 시험해 보세요.
 - 싱글플레이용입니다. 방장이 "선택형 MOD 사용"을 켜면 콘보이에서도 쓸 수 있지만, 아직 시험해 보지 못해서 피드백이 필요합니다.
 - 실행 중인 게임의 메모리에서 작동하며 게임 파일은 바꾸지 않습니다. 게임이 업데이트되면 일부 기능이 멈출 수 있습니다.
